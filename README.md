@@ -1,10 +1,20 @@
-# Maaster
+# MAASTER STUDIOS
 
-### Indie Game Developer · Roblox Studio · Game Systems
+### Independent Game Development · Roblox Studio · Gameplay Systems
+
+[🌐 **Visit Maaster Studios — maaster studios website**](https://emilwernerpfeifer-cmd.github.io/maaster-studios/)
 
 I build original game experiences with a focus on gameplay, immersive worlds, and systems that work together.
 
 ---
+
+## Current projects
+
+- **Counter Cube 2** — A competitive tactical shooter project inspired by classic round-based FPS gameplay.
+- **Dead Horizon** — A survival experience built around exploration, crafting, threats, and atmosphere.
+- **Save the World — Preservation** — An ongoing preservation-focused project.
+
+Explore project details, visuals, and development information on the **[Maaster Studios website](https://emilwernerpfeifer-cmd.github.io/maaster-studios/)**.
 
 ## What I focus on
 
@@ -13,10 +23,6 @@ I build original game experiences with a focus on gameplay, immersive worlds, an
 - **World building** — Designing detailed maps, environments, and atmosphere.
 - **UI & player experience** — Making interfaces clear, readable, and intuitive.
 - **Iteration** — Testing, improving, and refining ideas step by step.
-
-## Current interests
-
-Roblox development · Survival games · Multiplayer systems · Level design · Game UI · 3D workflows
 
 ## My philosophy
 
